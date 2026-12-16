@@ -1,0 +1,52 @@
+SHOVES & BONES — FICHA DO JOGO
+==============================
+
+Nome: Shoves & Bones
+Gênero: RPG tático por turnos, com arte em pixel
+Plataforma: PC (Steam)
+Jogadores: 1 a 4 (campanha sozinho ou cooperativa online)
+Modos: Campanha (3 atos, 12 lutas), Arena e Batalha PvP online, com ranking
+Dificuldade: Fácil, Normal e Difícil, com treino guiado
+Idiomas: Português do Brasil  [outros idiomas: A PREENCHER]
+Lançamento: [A PREENCHER]
+Preço: [A PREENCHER]
+Estúdio: [A PREENCHER]
+Página na Steam: [A PREENCHER]
+Discord: [A PREENCHER]
+Site: [A PREENCHER]
+Contato para imprensa: [A PREENCHER]
+
+
+DESCRIÇÃO CURTA
+---------------
+Um RPG tático por turnos. Empurre os mortos de Cinzal para fora do caminho, sozinho ou com amigos.
+
+
+DESCRIÇÃO LONGA
+---------------
+Shoves & Bones é um RPG tático por turnos com arte em pixel. Em Cinzal, uma cidade que vive do calor que sobe da mina, os mortos se levantam toda noite ao som da sirene. Um grupo de mercenários chega para tomar o anel que abre o selo da mina antes que a cidade queime.
+
+Empurre inimigos contra paredes e perigos, ataque pelas costas, combine fogo, veneno, cegueira e lentidão, e resgate novos heróis pelo caminho. Jogue a campanha de três atos sozinho ou com amigos online, encare a Arena ou enfrente outros jogadores no PvP.
+
+
+O QUE TEM NO JOGO
+-----------------
+- Luta em grade por turnos: empurre inimigos contra paredes, outros inimigos e perigos.
+- Golpe pelas costas causa mais dano; no fim do turno, cada herói escolhe para onde olha.
+- Fogo, fumaça e vapor mudam o mapa; cobertura bloqueia ataques de longe.
+- Quatro efeitos (queimando, envenenado, cego e lento), e cada herói caça um deles.
+- Combos carregam um golpe especial de tela inteira, que passa de uma luta para a outra.
+- 14 heróis; alguns são resgatados no meio das lutas da campanha.
+- Fogueira entre as lutas: talentos, bolsa, o Mascate e eventos com escolhas.
+- Campanha de 3 atos e 12 lutas, dos Subúrbios até o fundo da Mina.
+
+
+O QUE ESTÁ NESTE KIT
+--------------------
+logo/       logo com e sem explosão (PNG, fundo transparente) e ícone
+arte/       arte principal, cápsulas da Steam, banner largo e imagem de compartilhamento
+capturas/   lutas/ (1920x1080, gravadas do jogo) e telas/ (1280x720)
+herois/     cartas dos 14 heróis
+
+O trailer (MP4) está para baixar separado no site, na seção Imprensa.
+Pode usar estas imagens em matérias, vídeos e transmissões sobre o jogo.
